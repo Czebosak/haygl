@@ -8,6 +8,7 @@
 
 struct Vertex3D {
     glm::vec3 position;
+    glm::vec3 normal;
     glm::vec2 uv;
 };
 
@@ -27,6 +28,9 @@ public:
     Mesh3D();
 
     Mesh3D(std::vector<Vertex3D>&& vertices, std::vector<u32>&& indices);
+
+    static Mesh3D cube(float size = 1.0f);
+    static Mesh3D plane(glm::vec2 size, glm::ivec2 subdivide = glm::ivec2(0, 0));
 
     void bind() const;
     void unbind() const;

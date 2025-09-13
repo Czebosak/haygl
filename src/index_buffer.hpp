@@ -9,6 +9,7 @@ private:
 public:
     IndexBuffer();
     IndexBuffer(const u32* data, u32 count);
+    IndexBuffer(const u8* data, u32 count);
     ~IndexBuffer();
 
     void bind() const;

@@ -24,7 +24,7 @@ public:
     };
 
     Sprite2D(const Texture texture, const glm::mat4 transform, Anchor anchor = Anchor::Center, const Shader shader = Shader(SPRITE_SHADER_PATH));
-    Sprite2D(const Texture texture, const glm::vec2 translation = glm::vec2(0.0f), float rotation = 0.0f, Anchor anchor = Anchor::Center, const Shader shader = Shader(SPRITE_SHADER_PATH));
+    Sprite2D(const Texture texture, const glm::vec2 translation = glm::vec2(0.0f), float rotation = 0.0f, Anchor anchor = Anchor::Center, Shader&& shader = Shader(SPRITE_SHADER_PATH));
 
     void render(const Renderer& renderer);
 

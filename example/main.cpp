@@ -4,7 +4,6 @@
 #include <renderer.hpp>
 #include <shader.hpp>
 #include <texture.hpp>
-#include <sprite.hpp>
 
 #include <vertex_buffer_layout.hpp>
 #include <vertex_buffer.hpp>

@@ -10,6 +10,7 @@ Shader::Shader(const std::string& filepath, const std::string& mvp_uniform_name)
     Shader::ProgramSource source = parse(filepath);
 
     id = create(source);
+
     if (mvp_uniform_name != "") {
         mvp_uniform_location = get_uniform_location(mvp_uniform_name);
     }
@@ -107,8 +108,16 @@ void Shader::set_uniform_v2(const std::string& name, float x, float y) {
     gl_call(glUniform2f(get_uniform_location(name.c_str()), x, y));
 }
 
+void Shader::set_uniform_v3(const std::string& name, float x, float y, float z) {
+    gl_call(glUniform3f(get_uniform_location(name.c_str()), x, y, z));
+}
+
 void Shader::set_uniform_v4(const std::string& name, float x, float y, float z, float w) {
     gl_call(glUniform4f(get_uniform_location(name.c_str()), x, y, z, w));
+}
+
+void Shader::set_uniform_uv2(const std::string& name, u32 x, u32 y) {
+    gl_call(glUniform2ui(get_uniform_location(name.c_str()), x, y));
 }
 
 void Shader::set_uniform_mat4f(const std::string& name, const glm::mat4& matrix) {

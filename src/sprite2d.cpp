@@ -2,10 +2,9 @@
 
 #include <numeric>
 
+//Sprite2D::Sprite2D(const Texture texture, const glm::mat4 transform, Anchor anchor, const Shader shader) : shader(SPRITE_SHADER_PATH) {}
 
-Sprite2D::Sprite2D(const Texture texture, const glm::mat4 transform, Anchor anchor, const Shader shader) : shader(SPRITE_SHADER_PATH) {}
-
-Sprite2D::Sprite2D(const Texture texture, const glm::vec2 translation, float rotation, Anchor anchor, const Shader shader) : translation(translation), rotation(rotation), shader(shader) {
+/* Sprite2D::Sprite2D(const Texture texture, const glm::vec2 translation, float rotation, Anchor anchor, Shader&& shader) : translation(translation), rotation(rotation), shader(std::move(shader)) {
     int width = texture.get_width();
     int height = texture.get_height();
     glm::vec2 size(width, height);
@@ -54,3 +53,4 @@ void Sprite2D::render(const Renderer& renderer) {
     mesh.bind();
     shader.bind();
 }
+ */

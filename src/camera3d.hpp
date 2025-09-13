@@ -19,4 +19,6 @@ public:
     Camera3D(u32 width, u32 height, glm::vec3 position, glm::mat4 projection);
     
     glm::mat4 matrix() const;
+
+    glm::vec3 forward() const;
 };

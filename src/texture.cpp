@@ -1,5 +1,7 @@
 #include "texture.hpp"
 
+#include <stb_image.h>
+
 Texture::Texture(const std::string& path, GLenum filter, GLenum internal_format, GLenum format) : file_path(path) {
     stbi_set_flip_vertically_on_load(true);
     u8* local_buffer = stbi_load(file_path.c_str(), &width, &height, &bpp, 4);

@@ -27,7 +27,7 @@ private:
 
     i32 get_uniform_location(const std::string& name);
 public:
-    Shader(const std::string& filepath, const std::string& mvp_uniform_name = "mvp");
+    Shader(const std::string& filepath, const std::string& mvp_uniform_name = "u_mvp");
     ~Shader();
 
     void bind() const;
@@ -64,6 +64,8 @@ public:
     void set_uniform_1i(const std::string& name, int value);
     void set_uniform_1f(const std::string& name, float value);
     void set_uniform_v2(const std::string& name, float x, float y);
+    void set_uniform_v3(const std::string& name, float x, float y, float z);
     void set_uniform_v4(const std::string& name, float x, float y, float z, float w);
+    void set_uniform_uv2(const std::string& name, u32 x, u32 y);
     void set_uniform_mat4f(const std::string& name, const glm::mat4& matrix);
 };

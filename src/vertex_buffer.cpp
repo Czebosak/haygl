@@ -1,5 +1,5 @@
 #include "vertex_buffer.hpp"
-#include "renderer.hpp"
+#include <renderer.hpp>
 
 VertexBuffer::VertexBuffer() {
     id = 0;
@@ -23,8 +23,8 @@ void VertexBuffer::unbind() const {
     gl_call(glBindBuffer(GL_ARRAY_BUFFER, 0));
 }
 
-void VertexBuffer::set_data(const void* data, size_t size) {
-    gl_call(glBufferSubData(GL_ARRAY_BUFFER, 0, size, data));
+void VertexBuffer::set_data(const void* data, size_t size, size_t offset) {
+    gl_call(glBufferSubData(GL_ARRAY_BUFFER, offset, size, data));
 }
 
 void VertexBuffer::resize(size_t new_size) {

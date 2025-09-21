@@ -62,6 +62,7 @@ public:
 
     // set uniforms
     void set_uniform_1i(const std::string& name, int value);
+    void set_uniform_1u(const std::string& name, u32 value);
     void set_uniform_1f(const std::string& name, float value);
     void set_uniform_v2(const std::string& name, float x, float y);
     void set_uniform_v3(const std::string& name, float x, float y, float z);

@@ -14,7 +14,7 @@ public:
     void bind() const;
     void unbind() const;
 
-    void set_data(const void* data, size_t size);
+    void set_data(const void* data, size_t size, size_t offset = 0);
     void resize(size_t new_size);
     
 

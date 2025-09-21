@@ -100,6 +100,10 @@ void Shader::set_uniform_1i(const std::string& name, int value) {
     gl_call(glUniform1i(get_uniform_location(name.c_str()), value));
 }
 
+void Shader::set_uniform_1u(const std::string& name, u32 value) {
+    gl_call(glUniform1ui(get_uniform_location(name.c_str()), value));
+}
+
 void Shader::set_uniform_1f(const std::string& name, float value) {
     gl_call(glUniform1f(get_uniform_location(name.c_str()), value));
 }
